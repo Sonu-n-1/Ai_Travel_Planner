@@ -121,7 +121,7 @@ Enter the API key securely when prompted by the application.
 **Step 5: Run in Google Colab by Changing Run time as GPU&#x20;**
 
 ```bash
-Google colab
+Google colab by Changing Run time as GPU
 ```
 
 Open `AI_Travel_Planner(GenAi).ipynb` and execute the cells.
